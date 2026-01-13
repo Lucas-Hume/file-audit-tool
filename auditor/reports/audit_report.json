@@ -1,0 +1,50 @@
+{
+    "timestamp": "2026-01-09T11:15:25.675230",
+    "scanned_files_log": [
+        {
+            "file_name": "contact.html",
+            "original_path": "C:\\Users\\lucas\\Documents\\contact.html",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\contact.html",
+            "age_days": 47,
+            "size_bytes": 1104,
+            "extension": ".html"
+        },
+        {
+            "file_name": "debug1.html",
+            "original_path": "C:\\Users\\lucas\\Documents\\debug1.html",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\debug1.html",
+            "age_days": 47,
+            "size_bytes": 307,
+            "extension": ".html"
+        },
+        {
+            "file_name": "debug2_with_errors-Lucas Hume.html",
+            "original_path": "C:\\Users\\lucas\\Documents\\debug2_with_errors-Lucas Hume.html",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\debug2_with_errors-Lucas Hume.html",
+            "age_days": 43,
+            "size_bytes": 643,
+            "extension": ".html"
+        },
+        {
+            "file_name": "debug2_with_errors.html",
+            "original_path": "C:\\Users\\lucas\\Documents\\debug2_with_errors.html",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\debug2_with_errors.html",
+            "age_days": 42,
+            "size_bytes": 468,
+            "extension": ".html"
+        },
+        {
+            "file_name": "TaskThree.html",
+            "original_path": "C:\\Users\\lucas\\Documents\\TaskThree.html",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\TaskThree.html",
+            "age_days": 44,
+            "size_bytes": 716,
+            "extension": ".html"
+        }
+    ],
+    "total_files_scanned": 5,
+    "by_extension": {
+        ".html": 5
+    },
+    "total_size_bytes": 3238
+}

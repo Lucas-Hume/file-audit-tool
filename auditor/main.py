@@ -1,8 +1,10 @@
 from scanner import scan_files
 from reporter import generate_report, save_report
-import logging, argparse
+import logging, argparse,json
 from config import TARGET_DIR
+from database import create_tables,insert_run,insert_file
 
+create_tables()
 # Argument parser for command-line options
 
 def parse_args():
@@ -46,21 +48,40 @@ def main():
 
     #override parameters if nothing provided
 
-    scan_results = scan_files(
+    scan_results,is_dry_run = scan_files(
     override_days=args.days,
     override_extensions=args.extensions,
-    dry_run=args.dry_run,
+    dry_run_override=args.dry_run,
     verbose=args.verbose
     )
     if not scan_results:
         logging.info("No files found matching criteria.")
         return
+    if not is_dry_run:
+
+        for item in scan_results:
+            insert_file(
+                item["file_name"],
+                item["new_path"],
+                item["age_days"],
+                item["extension"],
+                item["size_bytes"]
+            )
     
-    report= generate_report(scan_results)
+            report= generate_report(scan_results)
+            insert_run(
+                report["timestamp"],
+                report["total_files_scanned"],
+                report["total_size_bytes"],
+                json.dumps(report["by_extension"])
+            )
+    else:
+        report= generate_report(scan_results)
 
     save_report(report)
+    report_path= save_report(report)
     logging.info("File audit completed.")
-    print(f"report saved to {save_report(report)}")
+    print(f"report saved to {report_path}")
     print(args)
 
 if __name__ == "__main__":

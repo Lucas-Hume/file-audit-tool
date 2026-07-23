@@ -1,0 +1,76 @@
+{
+    "timestamp": "2026-07-18T11:14:04.892679",
+    "scanned_files_log": [
+        {
+            "file_name": "contact.html",
+            "original_path": "C:\\Users\\lucas\\Documents\\contact.html",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\contact.html",
+            "age_days": 237,
+            "size_bytes": 1104,
+            "extension": ".html"
+        },
+        {
+            "file_name": "debug1.html",
+            "original_path": "C:\\Users\\lucas\\Documents\\debug1.html",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\debug1.html",
+            "age_days": 237,
+            "size_bytes": 307,
+            "extension": ".html"
+        },
+        {
+            "file_name": "debug2_with_errors-Lucas Hume.html",
+            "original_path": "C:\\Users\\lucas\\Documents\\debug2_with_errors-Lucas Hume.html",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\debug2_with_errors-Lucas Hume.html",
+            "age_days": 233,
+            "size_bytes": 643,
+            "extension": ".html"
+        },
+        {
+            "file_name": "debug2_with_errors.html",
+            "original_path": "C:\\Users\\lucas\\Documents\\debug2_with_errors.html",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\debug2_with_errors.html",
+            "age_days": 233,
+            "size_bytes": 468,
+            "extension": ".html"
+        },
+        {
+            "file_name": "Mobile apps-Client report- Lucas Hume.pdf",
+            "original_path": "C:\\Users\\lucas\\Documents\\Mobile apps-Client report- Lucas Hume.pdf",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\Mobile apps-Client report- Lucas Hume.pdf",
+            "age_days": 66,
+            "size_bytes": 1189697,
+            "extension": ".pdf"
+        },
+        {
+            "file_name": "resume Lucas Hume 14-03-2026.pdf",
+            "original_path": "C:\\Users\\lucas\\Documents\\resume Lucas Hume 14-03-2026.pdf",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\resume Lucas Hume 14-03-2026.pdf",
+            "age_days": 125,
+            "size_bytes": 74958,
+            "extension": ".pdf"
+        },
+        {
+            "file_name": "SQL server info.txt",
+            "original_path": "C:\\Users\\lucas\\Documents\\SQL server info.txt",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\SQL server info.txt",
+            "age_days": 81,
+            "size_bytes": 122,
+            "extension": ".txt"
+        },
+        {
+            "file_name": "TaskThree.html",
+            "original_path": "C:\\Users\\lucas\\Documents\\TaskThree.html",
+            "new_path": "C:\\Users\\lucas\\Documents\\html_files\\TaskThree.html",
+            "age_days": 234,
+            "size_bytes": 716,
+            "extension": ".html"
+        }
+    ],
+    "total_files_scanned": 8,
+    "by_extension": {
+        ".html": 5,
+        ".pdf": 2,
+        ".txt": 1
+    },
+    "total_size_bytes": 1268015
+}
